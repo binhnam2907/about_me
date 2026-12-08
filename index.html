@@ -2,466 +2,646 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Le Nguyen Binh Nam | AI Researcher</title>
-  <meta name="description" content="Le Nguyen Binh Nam — AI Engineer and AI Researcher seeking PhD scholarship opportunities in Medical Image Analysis and Large Vision-Language Models.">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Le Nguyen Binh Nam · Senior AI Engineer</title>
+  <meta name="description" content="Le Nguyen Binh Nam is a Senior AI Engineer in Ho Chi Minh City with 4+ years shipping LLM agents, agent evaluation, RAG and Document AI to production, plus research in medical image analysis (WACV 2026, MICCAI 2025 Workshop).">
+  <meta name="theme-color" content="#f4f6f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Le Nguyen Binh Nam · Senior AI Engineer">
+  <meta property="og:description" content="LLM agents, agent evaluation, RAG and Document AI in production. Research in medical image analysis.">
+  <meta property="og:url" content="https://binhnam2907.github.io/about_me/">
+  <meta property="og:image" content="https://binhnam2907.github.io/about_me/img/portrait.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b7a52'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EBN%3C/text%3E%3C/svg%3E">
+  <script>
+    // Apply a saved theme choice before first paint.
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-theme', savedTheme);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Schibsted+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Le Nguyen Binh Nam",
+    "jobTitle": "Senior AI Engineer",
+    "worksFor": { "@type": "Organization", "name": "FPT Software" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Ho Chi Minh City", "addressCountry": "VN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Science, VNU-HCM" },
+    "url": "https://binhnam2907.github.io/about_me/",
+    "image": "https://binhnam2907.github.io/about_me/img/portrait.jpg",
+    "sameAs": [
+      "https://linkedin.com/in/binhnam2907",
+      "https://github.com/binhnam2907",
+      "https://scholar.google.com/citations?user=-wDkn7AAAAAJ"
+    ]
+  }
+  </script>
 </head>
 <body>
 
-<nav>
-  <div class="nav-inner">
-    <a class="brand" href="#">Le Nguyen Binh Nam</a>
-    <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+<a class="skip" href="#experience">Skip to experience</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Le Nguyen Binh Nam</a>
     <ul class="nav-links">
-      <li><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">bio</a></li>
-      <li><a href="#" onclick="switchTab('research');return false">research</a></li>
-      <li><a href="cv/CV_AI_LNBN.pdf" target="_blank">cv</a></li>
-      <li><a href="https://scholar.google.com/citations?user=-wDkn7AAAAAJ&hl=en" target="_blank">scholar</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
     </ul>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
+      <a class="btn btn-primary btn-sm" href="cv/LNBN-Senior-AI-Engineer.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV</a>
+    </div>
   </div>
-</nav>
+</header>
 
-<main>
+<main id="top">
 
-<!-- ─── About (always visible) ─── -->
-<section class="about">
-  <div class="about-photo">
-    <img src="img/profile.jpg" alt="Le Nguyen Binh Nam">
+<!-- ─── Hero ─── -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">
+        <span class="status">Senior AI Engineer at FPT Software</span>
+        <span>Ho Chi Minh City, Vietnam</span>
+      </div>
+      <h1>Le Nguyen Binh Nam</h1>
+      <p class="lede">4+ years shipping LLM agents, RAG and Document AI to production.</p>
+      <p class="hero-body">
+        At FPT Software I built the evaluation benchmark, tool layer and two-way live sync for an agent that edits live customer websites, and the evidence-retrieval layer of an AWS Bedrock root-cause-analysis agent. Earlier work spans UI generation at Visily, multimodal RAG for construction documents, and medical imaging. I have led 5 junior engineers across two projects and a 4-member research team with the University of Houston, publishing at WACV and MICCAI.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="cv/LNBN-Senior-AI-Engineer.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Download CV</a>
+        <a class="btn" href="mailto:lnbinhnamhcmus@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+      </div>
+      <ul class="contact">
+        <li class="email"><a href="mailto:lnbinhnamhcmus@gmail.com">lnbinhnamhcmus@gmail.com</a><button class="copy-btn" type="button" data-copy="lnbinhnamhcmus@gmail.com">Copy</button></li>
+        <li><a href="tel:+84914278626"><i class="fa-solid fa-phone" aria-hidden="true"></i> 0914 278 626</a></li>
+        <li><a href="https://linkedin.com/in/binhnam2907" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=-wDkn7AAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Scholar</a></li>
+        <li><a href="https://github.com/binhnam2907" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
+      </ul>
+    </div>
+    <figure>
+      <img class="portrait" src="img/portrait.jpg" width="720" height="900" alt="Portrait of Le Nguyen Binh Nam in front of a pine-covered hillside town">
+    </figure>
   </div>
-  <div class="about-info">
-    <h1>Le Nguyen Binh Nam</h1>
-    <div class="subtitle">AI Engineer &amp; AI Researcher · PhD Scholarship Applicant</div>
-    <div class="affiliation">
-      <a href="https://www.fpt-software.com" target="_blank">FPT Software</a> · Research Collaborator, <a href="https://www.uh.edu" target="_blank">University of Houston</a> · <a href="https://www.hcmus.edu.vn" target="_blank">University of Science — VNU-HCM</a>
-    </div>
-    <div class="status-badge">Seeking funded PhD opportunities in Medical Image Analysis &amp; Large VLMs</div>
-    <p class="bio">
-      I am an <strong>AI Engineer &amp; AI Researcher</strong> based in Ho Chi Minh City, Viet Nam, with <strong>3+ years of professional AI experience</strong> and an active research collaboration with the <strong>University of Houston</strong>. My primary research focus is <strong>Medical Image Analysis</strong> and <strong>Large Vision-Language Models (Large VLMs)</strong>, with interests in explainable AI, computational pathology, and multimodal clinical reasoning.
-    </p>
-    <p class="bio">
-      I have contributed to <strong>4 research papers</strong> at venues and workshops including <strong>WACV</strong>, <strong>MICCAI Workshop</strong>, <strong>AAAI Workshop</strong>, and <strong>ICISN</strong>. My publication record spans whole-slide image classification, feature attribution, grounded clinical description generation, and Vietnamese VQA benchmarks.
-    </p>
-    <p class="bio">
-      I am seeking a <strong>funded PhD scholarship</strong> where I can study reliable medical AI systems and Large VLMs that connect visual evidence, language grounding, and expert feedback. In parallel, I bring production experience from FPT Software, Visily, Kegmil, and KMS Technology, where I built clinical assistants, document AI systems, generative design models, and multimodal RAG pipelines.
-    </p>
+</section>
 
-    <div class="research-interests">
-      <strong>Research Interests:</strong> Medical Image Analysis · Large Vision-Language Models · Computational Pathology · Explainable AI · Visual Question Answering · Multimodal Clinical Reasoning
+<!-- ─── Results ─── -->
+<section class="section" id="results">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Selected results</h2>
+      <span class="kicker legend"><span class="sw sw0"></span>before<span class="sw sw1"></span>after, on shipped systems</span>
+    </div>
+    <dl class="results">
+      <div class="result">
+        <dt>Agent task time</dt>
+        <dd class="value"><span class="to">−54%</span></dd>
+        <dd class="bars" aria-hidden="true"><span class="b0" style="--v:100%"></span><span class="b1" style="--v:46%"></span></dd>
+        <dd class="ctx">CMS Harness Agent, after the tool-layer redesign. Tool calls −68%, refused calls −94%.</dd>
+      </div>
+      <div class="result">
+        <dt>Benchmark pass rate</dt>
+        <dd class="value"><span class="from">89</span><span class="arrow">→</span><span class="to">96</span><small>/105</small></dd>
+        <dd class="bars" aria-hidden="true"><span class="b0" style="--v:84.8%"></span><span class="b1" style="--v:91.4%"></span></dd>
+        <dd class="ctx">Offline benchmark of 90 real customer requests × 3 CMS, with a live-page oracle.</dd>
+      </div>
+      <div class="result">
+        <dt>Tool calls per edit</dt>
+        <dd class="value"><span class="from">7.0</span><span class="arrow">→</span><span class="to">4.9</span></dd>
+        <dd class="bars" aria-hidden="true"><span class="b0" style="--v:100%"></span><span class="b1" style="--v:70%"></span></dd>
+        <dd class="ctx">Per-CMS create recipes and single-call deletes. Prompt tokens 152k → 105k.</dd>
+      </div>
+      <div class="result">
+        <dt>WordPress “Send” sync</dt>
+        <dd class="value"><span class="from">106</span><span class="arrow">→</span><span class="to">7</span><small>s</small></dd>
+        <dd class="bars" aria-hidden="true"><span class="b0" style="--v:100%"></span><span class="b1" style="--v:6.6%"></span></dd>
+        <dd class="ctx">Two-way live sync with checksum reads, three-way merge and compare-and-swap push.</dd>
+      </div>
+      <div class="result">
+        <dt>Recommendation accuracy</dt>
+        <dd class="value"><span class="from">74</span><span class="arrow">→</span><span class="to">92</span><small>%</small></dd>
+        <dd class="bars" aria-hidden="true"><span class="b0" style="--v:74%"></span><span class="b1" style="--v:92%"></span></dd>
+        <dd class="ctx">Healthcare consulting agent on LangGraph, with human-in-the-loop compliance review.</dd>
+      </div>
+      <div class="result">
+        <dt>Document extraction F1</dt>
+        <dd class="value"><span class="to">96</span><small>%</small></dd>
+        <dd class="bars" aria-hidden="true"><span class="b1" style="--v:96%"></span></dd>
+        <dd class="ctx">Enterprise Doc-AI engine on Docling and LlamaParse, 3× faster than manual baselines.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ─── Experience ─── -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Experience</h2>
+      <span class="kicker">2023 — now</span>
     </div>
 
-    <div class="profile-highlights" aria-label="Profile highlights">
-      <div><strong>4</strong><span>Research papers</span></div>
-      <div><strong>3+</strong><span>Years AI experience</span></div>
+    <!-- Positions: months since Jan 2023 ÷ 48. "now" = Dec 2026 (98.44%). -->
+    <div class="timeline" role="group" aria-label="Career timeline, 2023 to now">
+      <div class="tl">
+        <span class="tl-label">Full-time</span>
+        <div class="tl-track">
+          <a class="tl-seg" href="#role-kytesoft" style="--s:0%;--w:4.17%" title="KYTESOFT Technology · AI Engineer Intern · Jan – Mar 2023" aria-label="KYTESOFT Technology, Jan to Mar 2023"></a>
+          <a class="tl-seg" href="#role-kms" style="--s:4.17%;--w:29.16%" title="KMS Technology · AI Engineer · Mar 2023 – May 2024">KMS Technology</a>
+          <a class="tl-seg" href="#role-kegmil" style="--s:33.33%;--w:16.67%" title="Kegmil · AI Engineer · May 2024 – Jan 2025">Kegmil</a>
+          <a class="tl-seg" href="#role-visily" style="--s:50%;--w:25%" title="Visily · Senior AI Engineer · Jan 2025 – Jan 2026">Visily</a>
+          <a class="tl-seg now" href="#role-fpt" style="--s:75%;--w:23.44%" title="FPT Software · Senior AI Engineer · Jan 2026 – now">FPT Software</a>
+        </div>
+        <span class="tl-label">Freelance</span>
+        <div class="tl-track">
+          <a class="tl-seg" href="#role-freelance" style="--s:50%;--w:25%" title="Freelance · Senior AI Engineer · Jan – Dec 2025">Freelance agents</a>
+        </div>
+        <span class="tl-label">Research</span>
+        <div class="tl-track">
+          <a class="tl-seg now" href="#role-uh" style="--s:37.5%;--w:60.94%" title="University of Houston · Research Collaborator · Jul 2024 – now">University of Houston</a>
+        </div>
+        <span></span>
+        <div class="tl-axis" aria-hidden="true">
+          <span style="--s:0%">2023</span><span style="--s:25%">2024</span><span style="--s:50%">2025</span><span style="--s:75%">2026</span><span class="now-tick" style="--s:98.44%">now</span>
+        </div>
+      </div>
     </div>
 
-    <div class="contact-links">
-      <a href="mailto:lnbinhnamhcmus@gmail.com"><i class="fas fa-envelope"></i> lnbinhnamhcmus@gmail.com</a>
-      <a href="tel:+84914278626"><i class="fas fa-phone"></i> 0914 278 626</a>
-      <span class="contact-location"><i class="fas fa-location-dot"></i> Ho Chi Minh City, Viet Nam</span>
-      <a href="https://linkedin.com/in/binhnam2907" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-      <a href="https://scholar.google.com/citations?user=-wDkn7AAAAAJ&hl=en" target="_blank"><i class="fas fa-graduation-cap"></i> Scholar</a>
-      <a href="https://github.com/binhnam2907" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-      <a href="cv/CV_AI_LNBN.pdf" target="_blank"><i class="fas fa-file-pdf"></i> CV</a>
+    <div class="rows">
+
+      <article class="row" id="role-fpt">
+        <div class="meta"><strong>Jan 2026 — now</strong>Ho Chi Minh City</div>
+        <div>
+          <h3 class="org">FPT Software</h3>
+          <p class="role">Senior AI Engineer</p>
+
+          <div class="project">
+            <h4>CMS Harness Agent Builder</h4>
+            <p class="what">An LLM harness agent that edits live customer websites (WordPress, Joomla, EmDash) from chat.</p>
+            <ul class="points">
+              <li><strong>Agent evaluation.</strong> Built an offline benchmark of <span class="m">90</span> real customer-request cases × <span class="m">3</span> CMS, with snapshot restore per case and a live-page oracle tracking pass rate, latency, tool calls and tokens.</li>
+              <li><strong>Tool-layer redesign.</strong> Rebuilt the agent's tools: per-CMS tool sets, one-call text replace, refusals that name the next step, and a truncation guard with read-back. Task time <span class="m">−54%</span>, tool calls <span class="m">−68%</span>, refused calls <span class="m">−94%</span>, pass rate <span class="m">89 → 96/105</span>.</li>
+              <li><strong>Cost and latency.</strong> Cut agent steps per edit with per-CMS create recipes and single-call deletes. Prompt tokens <span class="m">−31%</span> (152k → 105k), tool calls per edit <span class="m">7.0 → 4.9</span>, pass <span class="m">118 → 120/120</span> non-image runs across 4 agent modes × 3 CMS.</li>
+              <li><strong>Multi-tenant sandboxing.</strong> Audited the shared agent host and closed <span class="m">5</span> cross-site isolation gaps (symlink escape, Unicode separator bypass, env-secret leak, shell for read-only roles, TOCTOU write race) with realpath fences, per-command secret scrubbing and atomic writes.</li>
+              <li><strong>Change verification.</strong> Added a vision-LLM post-edit check that compares before/after captures and sends the agent back when a change did not land. Pixel-diff crops raised correct verdicts <span class="m">39 → 52/54</span> at about 4–5 s per turn.</li>
+              <li><strong>Two-way live sync.</strong> Built sync between the agent's site copy and the customer's live Joomla/WordPress site: checksum-based incremental reads, three-way DB/file merge with ID remapping, compare-and-swap push with Undo. WordPress no-change sync <span class="m">62 → 7 s</span>, Send <span class="m">106 → 7 s</span>.</li>
+              <li><strong>Technical leadership.</strong> Led and mentored <span class="m">3</span> junior engineers: scoped features into tasks, reviewed designs and pull requests, and owned delivery to production.</li>
+            </ul>
+          </div>
+
+          <div class="project">
+            <h4>Incident Retrieval Agent</h4>
+            <p class="what">An AWS platform that investigates production incidents and drafts root-cause analyses.</p>
+            <ul class="points">
+              <li><strong>Evidence retrieval.</strong> Owned the evidence layer of an LLM RCA agent, merging New Relic and CloudWatch metrics, traces, logs and alerts with runbooks from AWS Bedrock Knowledge Bases (hybrid search, reranking) into one cited evidence set.</li>
+              <li><strong>Relevance ranking.</strong> Ranked evidence per incident to keep context small and on-topic: best of <span class="m">15</span> traces by endpoint and status, runbook chunks <span class="m">≥ 0.4</span> (top 5) filtered by endpoint and tenant, <span class="m">≤ 10</span> metrics, <span class="m">≤ 200</span> signal-scored logs with repeats collapsed.</li>
+              <li><strong>Multi-agent RCA workflow.</strong> Extended a LangGraph workflow of <span class="m">3</span> parallel specialist LLMs (monitoring, code, knowledge) over a closed, redacted evidence set, with independent validation and at most 3 re-query rounds. Added log/trace observations and schema-enforced output sanitisation.</li>
+              <li><strong>Durable execution.</strong> Made RCA runs failure-tolerant with async Lambda dispatch and in-process fallback, worker leases that resume stalled runs, run state in PostgreSQL, and idempotent incident sync via content-hash IDs.</li>
+              <li><strong>Code-aware fixes and SLOs.</strong> Built per-branch code-graph indexing in Memgraph (each commit indexed once) that feeds fix recommendations with bounded context (<span class="m">≤ 8 files, 96 KB</span>), plus the SLA service for MTTR/MTTD and SLO attainment from batched NRQL with DB fallback.</li>
+              <li><strong>Technical leadership.</strong> Led and mentored <span class="m">2</span> junior engineers through scoping, design and code review, and delivery to production.</li>
+            </ul>
+          </div>
+
+          <ul class="chips">
+            <li>LangGraph</li><li>AWS Bedrock</li><li>Lambda</li><li>Vision LLM</li><li>Hybrid search</li><li>PostgreSQL</li><li>Memgraph</li><li>New Relic</li><li>CloudWatch</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="role-visily">
+        <div class="meta"><strong>Jan 2025 — Jan 2026</strong></div>
+        <div>
+          <h3 class="org">Visily</h3>
+          <p class="role">Senior AI Engineer</p>
+          <p class="org-note">AI-powered UI/UX design platform that turns sketches and screenshots into high-fidelity wireframes and interactive prototypes.</p>
+          <ul class="points">
+            <li><strong>Text to Design.</strong> Fine-tuned, evaluated and deployed custom LLaMA models on Amazon SageMaker with RAG grounding. Prompt-to-design relevance <span class="m">+30%</span>.</li>
+            <li><strong>Screenshot to Design.</strong> Hybrid pipeline of YOLO object detection and LLM code generation that reconstructs UI layouts from raw screenshots. Accuracy <span class="m">+25%</span>, with manual adjustments eliminated.</li>
+            <li><strong>Modify Design.</strong> Cross-screen modification services that use NLP and layout understanding to automate multi-page UI design iterations.</li>
+            <li><strong>Any to Component.</strong> Engine that turns unstructured user input into standardized UI components. Design-system adherence <span class="m">+35%</span>.</li>
+            <li><strong>Auto Prototype.</strong> Parallelized the engine. End-to-end execution time <span class="m">−60%</span> and higher concurrent capacity.</li>
+            <li><strong>Image Generation.</strong> Multimodal generation module on Stable Diffusion and Google ImageGen. User-generated assets <span class="m">+40%</span>.</li>
+          </ul>
+          <ul class="chips">
+            <li>LLaMA fine-tuning</li><li>Amazon SageMaker</li><li>RAG</li><li>YOLO</li><li>Stable Diffusion</li><li>FastAPI</li><li>TypeScript</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="role-freelance">
+        <div class="meta"><strong>Jan 2025 — Dec 2025</strong></div>
+        <div>
+          <h3 class="org">Freelance</h3>
+          <p class="role">Senior AI Engineer</p>
+
+          <div class="project">
+            <h4>Healthcare Sales &amp; Consulting Agent</h4>
+            <ul class="points">
+              <li>Stateful multi-agent workflow on LangGraph and LangSmith for multi-turn medical product consultations with deterministic routing.</li>
+              <li>Human-in-the-loop review for consulting compliance, with <span class="m">100%</span> adherence to regulatory healthcare standards.</li>
+              <li>Tuned tool calling and RAG retrieval. Product recommendation accuracy <span class="m">74% → 92%</span>; human medical triage time <span class="m">−45%</span>.</li>
+              <li>Session memory and state in Redis with sub-second context recovery across long conversations.</li>
+            </ul>
+          </div>
+
+          <div class="project">
+            <h4>Enterprise Doc-AI &amp; Long-Context Consulting Agent</h4>
+            <ul class="points">
+              <li>Document extraction engine on Docling and LlamaParse for unstructured enterprise PDFs: <span class="m">96%</span> F1 and <span class="m">3×</span> faster than manual baselines.</li>
+              <li>Layout-aware long-context retrieval with PageIndex and SimpleMem. Top-1 retrieval accuracy <span class="m">+28%</span>.</li>
+              <li>Chunking and hybrid search (dense vectors + BM25) that keep hallucination on technical tables under <span class="m">2%</span>.</li>
+              <li>Persistent multi-turn memory across cross-document queries, shipped as async FastAPI and Docker microservices.</li>
+            </ul>
+          </div>
+
+          <div class="project">
+            <h4>SDLC &amp; QA Automation Agent</h4>
+            <ul class="points">
+              <li>Code scaffolding engine on the Claude Agent SDK and Skills. Initial setup effort <span class="m">−60%</span>.</li>
+              <li>Self-executing agentic UI tests at <span class="m">85%</span> coverage, with autonomous error reporting and self-correction that cut QA hours <span class="m">50%</span> per release.</li>
+              <li>JIRA-to-code mapping that cut Product Owner admin overhead <span class="m">40%</span>, with isolated Docker runtimes for reproducible test runs.</li>
+            </ul>
+          </div>
+
+          <ul class="chips">
+            <li>LangGraph</li><li>LangSmith</li><li>Redis</li><li>Docling</li><li>LlamaParse</li><li>PageIndex</li><li>SimpleMem</li><li>BM25</li><li>Claude Agent SDK</li><li>Docker</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="role-kegmil">
+        <div class="meta"><strong>May 2024 — Jan 2025</strong></div>
+        <div>
+          <h3 class="org">Kegmil</h3>
+          <p class="role">AI Engineer</p>
+
+          <div class="project">
+            <h4>ConstructChatbot</h4>
+            <p class="what">Multimodal RAG for construction blueprints and technical PDFs.</p>
+            <ul class="points">
+              <li>Parsing pipeline on PaddleOCR, LayoutLM and Node.js async queues for complex blueprints, tables and dimension annotations.</li>
+              <li><span class="m">94%</span> retrieval accuracy across spatial drawing legends, deployed for an enterprise client.</li>
+            </ul>
+          </div>
+
+          <div class="project">
+            <h4>Agentic Call Center</h4>
+            <ul class="points">
+              <li>Real-time voice assistant on Deepgram STT/TTS and Node.js WebSockets, with bidirectional audio under <span class="m">300 ms</span>.</li>
+              <li>Multi-agent state machines for call routing, edge-case fallbacks and structured CRM data collection.</li>
+            </ul>
+          </div>
+
+          <div class="project">
+            <h4>TestandTick</h4>
+            <ul class="points">
+              <li>Node.js webhook service that turns JIRA user stories into executable test cases. QC throughput <span class="m">+60%</span>, Product Owner admin overhead <span class="m">−40%</span>.</li>
+            </ul>
+          </div>
+
+          <ul class="chips">
+            <li>Multimodal RAG</li><li>PaddleOCR</li><li>LayoutLM</li><li>Deepgram</li><li>Node.js</li><li>WebSockets</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="role-kms">
+        <div class="meta"><strong>Mar 2023 — May 2024</strong></div>
+        <div>
+          <h3 class="org">KMS Technology</h3>
+          <p class="role">AI Engineer</p>
+
+          <div class="project">
+            <h4>Innovation Center · HRM systems</h4>
+            <ul class="points">
+              <li>Employee contribution tracking on CrewAI with human-in-the-loop workflows for data integrity.</li>
+              <li>RAG orchestration layer on LlamaIndex and FastAPI that automates internal HRM querying and reporting.</li>
+            </ul>
+          </div>
+
+          <div class="project">
+            <h4>Innovation Labs · KMS Healthcare</h4>
+            <ul class="points">
+              <li><strong>GenCXR.</strong> Chest X-ray detection and segmentation on PyTorch, Detectron2 and SAM, feeding a vision-language workflow that drafts radiology reports and lets clinicians query the results. <strong>High Excellence in AI</strong> and <strong>2nd Prize at Techcon23</strong>.</li>
+              <li><strong>Prescription Reminder.</strong> OCR and LlamaIndex extract dosage data from prescription images and schedule patient reminders.</li>
+            </ul>
+          </div>
+
+          <ul class="chips">
+            <li>PyTorch</li><li>Detectron2</li><li>SAM</li><li>VLM</li><li>CrewAI</li><li>LlamaIndex</li><li>FastAPI</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="role-kytesoft">
+        <div class="meta"><strong>Jan 2023 — Mar 2023</strong></div>
+        <div>
+          <h3 class="org">KYTESOFT Technology</h3>
+          <p class="role">AI Engineer Intern</p>
+          <ul class="points">
+            <li>Face recognition pipeline with RetinaFace for detection and ArcFace for verification.</li>
+          </ul>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<!-- ─── Tab Bar ─── -->
-<div class="tabs-bar">
-  <button class="tab-btn active" data-tab="phd" onclick="switchTab('phd')">PhD Focus</button>
-  <button class="tab-btn" data-tab="publications" onclick="switchTab('publications')">Publications</button>
-  <button class="tab-btn" data-tab="research" onclick="switchTab('research')">Research</button>
-  <button class="tab-btn" data-tab="experience" onclick="switchTab('experience')">Industry</button>
-  <button class="tab-btn" data-tab="news" onclick="switchTab('news')">News</button>
-  <button class="tab-btn" data-tab="projects" onclick="switchTab('projects')">Projects</button>
-  <button class="tab-btn" data-tab="education" onclick="switchTab('education')">Education</button>
-  <button class="tab-btn" data-tab="skills" onclick="switchTab('skills')">Skills</button>
-</div>
+<!-- ─── Research ─── -->
+<section class="section" id="research">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Research</h2>
+      <span class="kicker">4 papers · WACV, MICCAI Workshop, AAAI Workshop, ICISN</span>
+    </div>
 
-<!-- ═══════════════════ TAB: PhD Focus ═══════════════════ -->
-<div id="tab-phd" class="tab-panel active">
-  <h2 class="section-title">phd scholarship focus</h2>
+    <div class="rows">
+      <article class="row" id="role-uh">
+        <div class="meta"><strong>Jul 2024 — now</strong></div>
+        <div>
+          <h3 class="org">University of Houston</h3>
+          <p class="role">Research Collaborator</p>
+          <ul class="points">
+            <li>Lead a 4-member research team and work with research assistants and PhD candidates on visual question answering and medical image analysis.</li>
+          </ul>
+          <ul class="chips">
+            <li>Medical image analysis</li><li>Vision-language models</li><li>Computational pathology</li><li>Explainable AI</li><li>VQA</li>
+          </ul>
+        </div>
+      </article>
+    </div>
 
-  <div class="phd-intro">
-    <p>
-      I am looking for a PhD position where I can develop robust Medical Image Analysis methods and Large Vision-Language Models for healthcare. My strongest fit is with labs working on computational pathology, medical vision-language learning, explainability, visual question answering, or clinical AI systems that combine learning, grounding, retrieval, and human feedback.
-    </p>
+    <h3 class="sub-head">Publications</h3>
+    <div class="rows">
+      <article class="row pub">
+        <div class="meta"><span class="badge">WACV 2026</span></div>
+        <div>
+          <h3>Contrastive Integrated Gradients: A Feature Attribution-Based Method for Explaining Whole Slide Image Classification</h3>
+          <p class="authors">Anh Mai Vu, Tuan L. Vo, Ngoc Lam Quang Bui, <span class="me">Binh-Nam Le-Nguyen</span>, Akash Awasthi, Huy Quoc Vo, Thanh-Huy Nguyen, Zhu Han, Chandra Mohan, Hien Van Nguyen</p>
+          <p class="venue">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2026</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2511.08464" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://wacv.thecvf.com/virtual/2026/poster/242" target="_blank" rel="noopener">WACV poster</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="row pub">
+        <div class="meta"><span class="badge">MICCAI-W 2025</span></div>
+        <div>
+          <h3>GMAT: Grounded Multi-Agent Clinical Description Generation for Text Encoder in Vision-Language MIL for Whole Slide Image Classification</h3>
+          <p class="authors">Ngoc Bui Lam Quang, <span class="me">Binh-Nam Le-Nguyen</span>, Thanh-Huy Nguyen, Le Thien Phuc Nguyen, Quan Nguyen, Ulas Bagci</p>
+          <p class="venue">International Workshop on Emerging LLM/LMM Applications in Medical Imaging (MICCAI Workshop), 2025</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2508.01293" target="_blank" rel="noopener">arXiv</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="row pub">
+        <div class="meta"><span class="badge">AAAI-W 2026</span></div>
+        <div>
+          <h3>ViInfographicVQA: A Benchmark for Single and Multi-image Visual Question Answering on Vietnamese Infographics</h3>
+          <p class="authors">Tue-Thu Van-Dinh, Hoang-Duy Tran, Truong-Binh Duong, Mai-Hanh Pham, <span class="me">Binh-Nam Le-Nguyen</span>, Quoc-Thai Nguyen</p>
+          <p class="venue">AI4Research Workshop @ AAAI, 2026</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2512.12424" target="_blank" rel="noopener">arXiv</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="row pub">
+        <div class="meta"><span class="badge">ICISN 2025</span></div>
+        <div>
+          <h3>An Automated Pipeline for Constructing a Vietnamese VQA-NLE Dataset</h3>
+          <p class="authors">Truong-Binh Duong, Hoang-Minh Tran, <span class="me">Binh-Nam Le-Nguyen</span>, Dang-Thuan Duong</p>
+          <p class="venue">International Conference on Intelligent Systems &amp; Networks (ICISN), 2025</p>
+          <div class="links">
+            <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=-wDkn7AAAAAJ&amp;citation_for_view=-wDkn7AAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div>
+      </article>
+    </div>
   </div>
+</section>
 
-  <div class="focus-grid">
-    <div class="focus-card">
-      <h3>Research Direction</h3>
-      <p>Medical Image Analysis and Large VLMs for healthcare, especially whole-slide image classification, clinical description generation, visual grounding, and medical decision support.</p>
+<!-- ─── Projects ─── -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Projects</h2>
+      <span class="kicker">open source and hackathons</span>
     </div>
-    <div class="focus-card">
-      <h3>Research Evidence</h3>
-      <p>Co-authored 4 research papers across WACV, MICCAI Workshop, AAAI Workshop, and ICISN, with work on medical image explainability, VQA, and grounded clinical vision-language learning.</p>
-    </div>
-    <div class="focus-card">
-      <h3>Engineering Strength</h3>
-      <p>Built production AI systems with PyTorch, FastAPI, Docker, RAG, OCR, LLMs, multi-agent orchestration, and document AI across healthcare, design automation, and enterprise workflows.</p>
-    </div>
-    <div class="focus-card">
-      <h3>PhD Readiness</h3>
-      <p>Experienced in reading papers, building baselines, training models, running evaluations, leading small research teams, and translating research ideas into tested systems.</p>
+    <div class="projects">
+      <article class="project-card">
+        <span class="kind">Benchmark study</span>
+        <h3><a href="https://binhnam2907.github.io/img_cls/" target="_blank" rel="noopener">Imbalanced CIFAR-10 Classification</a></h3>
+        <p>From-scratch PyTorch ResNet-50 on a 20:1 long-tail CIFAR-10. Compares 7 imbalance strategies (weighted CE, oversampling, focal loss, class-balanced loss, label smoothing, Mixup, CutMix) and a combined solution with per-class F1, training curves and heatmaps.</p>
+        <ul class="chips"><li>PyTorch</li><li>ResNet-50</li><li>Focal loss</li><li>CutMix</li></ul>
+      </article>
+      <article class="project-card">
+        <span class="kind">AIO2022 capstone</span>
+        <h3><a href="https://github.com/santapo/small_object_detection" target="_blank" rel="noopener">Small Object Detection</a></h3>
+        <p>Pre- and post-processing pipeline that improves any detector on small objects without retraining, with a Streamlit demo for interactive inference.</p>
+        <ul class="chips"><li>Object detection</li><li>Streamlit</li><li>Python</li></ul>
+      </article>
+      <article class="project-card">
+        <span class="kind">HackHCMC</span>
+        <h3><a href="https://github.com/binhnam2907/hackhcmc-AIO_CGLG2.0" target="_blank" rel="noopener">Heineken Image Analysis Tool</a></h3>
+        <p>Detects brand logos, products, consumers and advertising items: CLIP for location classification, OWLv2 and YOLOv10 for detection, PaddleOCR for text, Gemini for captioning.</p>
+        <ul class="chips"><li>CLIP</li><li>YOLOv10</li><li>OWLv2</li><li>Gemini</li></ul>
+      </article>
     </div>
   </div>
+</section>
 
-  <div class="statement-block">
-    <h3>Research Statement Snapshot</h3>
-    <p>
-      My long-term goal is to build Medical Image Analysis and Large VLM systems that are not only accurate, but also grounded, interpretable, and useful in high-stakes clinical domains. I am especially interested in methods that explain model decisions in medical images, align visual evidence with language, and support clinicians or domain experts through human-in-the-loop workflows.
-    </p>
-  </div>
-</div>
-
-<!-- ═══════════════════ TAB: News ═══════════════════ -->
-<div id="tab-news" class="tab-panel">
-  <h2 class="section-title">news</h2>
-  <table class="news-table">
-    <tr>
-      <td class="news-date">Jan 2026</td>
-      <td>Joined <a href="https://www.fpt-software.com" target="_blank">FPT Software</a> as a <strong>Senior AI Engineer</strong>, leading multi-agent, document AI, and SDLC automation initiatives.</td>
-    </tr>
-    <tr>
-      <td class="news-date">Jan 2026</td>
-      <td>Paper <a href="#" onclick="switchTab('publications');return false"><strong>Contrastive Integrated Gradients</strong></a> accepted at <strong>WACV 2026</strong>.</td>
-    </tr>
-    <tr>
-      <td class="news-date">Jan 2025</td>
-      <td>Joined <a href="https://www.visily.ai" target="_blank">Visily</a> as an AI Engineer, working on generative design, screenshot-to-design, and multimodal layout generation.</td>
-    </tr>
-    <tr>
-      <td class="news-date">2025</td>
-      <td>Paper <a href="https://arxiv.org/abs/2508.01293" target="_blank"><strong>GMAT</strong></a> on grounded multi-agent clinical description accepted at MICCAI 2025 Workshop (LLM/LMM in Medical Imaging).</td>
-    </tr>
-    <tr>
-      <td class="news-date">2025</td>
-      <td>Paper <a href="https://arxiv.org/abs/2512.12424" target="_blank"><strong>ViInfographicVQA</strong></a> accepted at <strong>AI4Research Workshop @ AAAI 2026</strong>.</td>
-    </tr>
-    <tr>
-      <td class="news-date">2025</td>
-      <td>Paper on <strong>Automated Vietnamese VQA-NLE Dataset</strong> published at ICISN 2025.</td>
-    </tr>
-    <tr>
-      <td class="news-date">Jul 2024</td>
-      <td>Started research collaboration with <a href="https://www.uh.edu" target="_blank">University of Houston</a> on VQA &amp; Medical Imaging.</td>
-    </tr>
-  </table>
-</div>
-
-<!-- ═══════════════════ TAB: Publications ═══════════════════ -->
-<div id="tab-publications" class="tab-panel">
-  <h2 class="section-title">publications</h2>
-
-  <div class="pub-item">
-    <div class="pub-num">1</div>
-    <div class="pub-content">
-      <div class="pub-title">Contrastive Integrated Gradients: A Feature Attribution-Based Method for Explaining Whole Slide Image Classification</div>
-      <div class="pub-authors">Anh Mai Vu, Tuan L. Vo, Ngoc Lam Quang Bui, <span class="me">Binh-Nam Le-Nguyen</span>, Akash Awasthi, Huy Quoc Vo, Thanh-Huy Nguyen, Zhu Han, Chandra Mohan, Hien Van Nguyen</div>
-      <div class="pub-venue">Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2026</div>
-      <div class="pub-links">
-        <a href="https://arxiv.org/abs/2511.08464" target="_blank">arXiv</a>
-        <a href="https://wacv.thecvf.com/virtual/2026/poster/242" target="_blank">WACV</a>
+<!-- ─── Skills ─── -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Skills</h2>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <div class="meta"><strong>Agentic systems &amp; LLMs</strong></div>
+        <ul class="chips flush">
+          <li>LangGraph</li><li>CrewAI</li><li>Claude Agent SDK</li><li>LangChain</li><li>LlamaIndex</li><li>Hugging Face</li><li>Amazon Bedrock</li><li>SageMaker</li><li>LLM fine-tuning</li><li>Harness engineering</li><li>Tool use</li><li>Human-in-the-loop</li><li>Prompt engineering</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="meta"><strong>RAG &amp; Document AI</strong></div>
+        <ul class="chips flush">
+          <li>Multimodal RAG</li><li>Hybrid grounding</li><li>Docling</li><li>LlamaParse</li><li>PaddleOCR</li><li>LayoutLM</li><li>Donut</li><li>PageIndex</li><li>SimpleMem</li><li>Vector search</li><li>Knowledge graphs</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="meta"><strong>Computer vision &amp; GenAI</strong></div>
+        <ul class="chips flush">
+          <li>YOLO</li><li>Detectron2</li><li>SAM</li><li>Image-to-code</li><li>UI generation</li><li>Stable Diffusion</li><li>Google ImageGen</li><li>RetinaFace</li><li>ArcFace</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="meta"><strong>Infrastructure &amp; MLOps</strong></div>
+        <ul class="chips flush">
+          <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>SQL</li><li>PyTorch</li><li>TensorFlow</li><li>OpenCV</li><li>ONNX</li><li>AWS</li><li>GCP</li><li>Azure</li><li>FastAPI</li><li>Docker</li><li>TorchServe</li><li>CUDA</li><li>PostgreSQL</li><li>Redis</li><li>Git</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="meta"><strong>Leadership &amp; language</strong></div>
+        <ul class="chips flush">
+          <li>System architecture</li><li>Technical decisions</li><li>Mentoring</li><li>Cross-functional work</li><li>TOEIC 725/990 L&amp;R</li><li>TOEIC 300/400 S&amp;W</li>
+        </ul>
       </div>
     </div>
   </div>
+</section>
 
-  <div class="pub-item">
-    <div class="pub-num">2</div>
-    <div class="pub-content">
-      <div class="pub-title">GMAT: Grounded Multi-Agent Clinical Description Generation for Text Encoder in Vision-Language MIL for Whole Slide Image Classification</div>
-      <div class="pub-authors">Ngoc Bui Lam Quang, <span class="me">Binh-Nam Le-Nguyen</span>, Thanh-Huy Nguyen, Le Thien Phuc Nguyen, Quan Nguyen, Ulas Bagci</div>
-      <div class="pub-venue">International Workshop on Emerging LLM/LMM Applications in Medical Imaging (MICCAI Workshop), 2025</div>
-      <div class="pub-links">
-        <a href="https://arxiv.org/abs/2508.01293" target="_blank">arXiv</a>
-      </div>
+<!-- ─── Education ─── -->
+<section class="section" id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Education</h2>
+      <span class="kicker">University of Science, VNU-HCM</span>
+    </div>
+    <div class="rows">
+      <article class="row">
+        <div class="meta"><strong>Master's</strong></div>
+        <div>
+          <h3 class="org">Master of Artificial Intelligence</h3>
+          <p class="role">University of Science, VNU-HCM</p>
+        </div>
+      </article>
+      <article class="row">
+        <div class="meta"><strong>2020 — 2024</strong>Bachelor's</div>
+        <div>
+          <h3 class="org">Bachelor of Computer Science</h3>
+          <p class="role">University of Science, VNU-HCM · High Quality Program</p>
+          <p class="org-note">Major in Data Science / Computer Science. GPA <span class="m">3.59/4.0</span>, Math GPA <span class="m">3.78/4.0</span>.</p>
+        </div>
+      </article>
     </div>
   </div>
-
-  <div class="pub-item">
-    <div class="pub-num">3</div>
-    <div class="pub-content">
-      <div class="pub-title">ViInfographicVQA: A Benchmark for Single and Multi-image Visual Question Answering on Vietnamese Infographics</div>
-      <div class="pub-authors">Tue-Thu Van-Dinh, Hoang-Duy Tran, Truong-Binh Duong, Mai-Hanh Pham, <span class="me">Binh-Nam Le-Nguyen</span>, Quoc-Thai Nguyen</div>
-      <div class="pub-venue">AI4Research Workshop @ AAAI, 2026</div>
-      <div class="pub-links">
-        <a href="https://arxiv.org/abs/2512.12424" target="_blank">arXiv</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="pub-item">
-    <div class="pub-num">4</div>
-    <div class="pub-content">
-      <div class="pub-title">An Automated Pipeline for Constructing a Vietnamese VQA-NLE Dataset</div>
-      <div class="pub-authors">Truong-Binh Duong, Hoang-Minh Tran, <span class="me">Binh-Nam Le-Nguyen</span>, Dang-Thuan Duong</div>
-      <div class="pub-venue">The International Conference on Intelligent Systems &amp; Networks (ICISN), 2025</div>
-      <div class="pub-links">
-        <a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-wDkn7AAAAAJ&citation_for_view=-wDkn7AAAAAJ:9yKSN-GCB0IC" target="_blank">Paper</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════════════ TAB: Research ═══════════════════ -->
-<div id="tab-research" class="tab-panel">
-  <h2 class="section-title">research experience</h2>
-
-  <div class="experience-item research-highlight">
-    <div class="exp-header">
-      <span class="exp-title">Research Collaborator</span>
-      <span class="exp-date">Jul 2024 — Present</span>
-    </div>
-    <div class="exp-company">AI VIETNAM · University of Houston</div>
-    <ul>
-      <li>Led a 4-member research team on Visual Question Answering (VQA) and Medical Imaging Analysis.</li>
-      <li>Developed <strong>Contrastive Integrated Gradients (CIG)</strong>, a novel feature attribution method for explainable whole slide image classification, validated on 3 cancer datasets (CAMELYON16, TCGA-RCC, TCGA-Lung). Published at <strong>WACV 2026</strong>.</li>
-      <li>Co-developed <strong>GMAT</strong>, a grounded multi-agent framework for clinical description generation in vision-language MIL pipelines for WSI classification. Published at <strong>MICCAI 2025 Workshop</strong>.</li>
-      <li>Built <strong>ViInfographicVQA</strong>, a Vietnamese infographic VQA benchmark with single- and multi-image evaluation settings. Accepted at <strong>AI4Research @ AAAI 2026</strong>.</li>
-      <li>Designed an automated pipeline for constructing Vietnamese VQA-NLE datasets. Published at <strong>ICISN 2025</strong>.</li>
-    </ul>
-    <div class="exp-tags">
-      <span>Medical Image Analysis</span><span>Large VLMs</span><span>Explainable AI</span><span>WSI Classification</span><span>VQA</span><span>PyTorch</span>
-    </div>
-  </div>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">AI Research Engineer</span>
-      <span class="exp-date">Mar 2023 — May 2024</span>
-    </div>
-    <div class="exp-company">KMS Technology · Innovation Labs (KMS Healthcare)</div>
-    <ul>
-      <li>Developed <strong>GenCXR</strong>, a chest X-ray object-detection + segmentation pipeline (PyTorch, Torchvision, Detectron2 / SAM) evaluated with mAP / IoU / F1, driving an LLM-based automated radiology report generator.</li>
-      <li>Trained and validated Computer Vision models (PyTorch) for pathology detection — <strong>High Excellence in AI</strong> and <strong>2nd Prize at Techcon23</strong>.</li>
-      <li>Integrated an <strong>LLM-based medical chatbot</strong> so clinicians can query and interact with generated radiology reports.</li>
-      <li>Built a <strong>Prescription Reminder</strong> system using OCR + LlamaIndex to extract medication data from images and automate dosage scheduling.</li>
-    </ul>
-    <div class="exp-tags">
-      <span>PyTorch</span><span>Detectron2</span><span>SAM</span><span>Medical Imaging</span><span>Computer Vision</span><span>LLMs</span><span>Report Generation</span>
-    </div>
-  </div>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">Research Foundation</span>
-      <span class="exp-date">2020 — Present</span>
-    </div>
-    <div class="exp-company">University of Science — VNU-HCM · Computer Science / Data Science</div>
-    <ul>
-      <li>Built a strong background in machine learning, deep learning, computer vision, NLP, and data science through coursework, research collaboration, and applied AI projects.</li>
-      <li>Bachelor GPA: 3.59 / 4.0; Math GPA: 3.78 / 4.0.</li>
-    </ul>
-  </div>
-</div>
-
-<!-- ═══════════════════ TAB: Industry Experience ═══════════════════ -->
-<div id="tab-experience" class="tab-panel">
-  <h2 class="section-title">industry experience</h2>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">Senior AI Engineer</span>
-      <span class="exp-date">Jan 2026 — Present</span>
-    </div>
-    <div class="exp-company">FPT Software</div>
-    <ul>
-      <li><strong>Healthcare Agent Chatbot:</strong> built a multi-agent clinical assistant with LangGraph &amp; LangSmith (tracing, evals, prompt regression) — 92% answer accuracy on clinical eval, 45% reduction in human triage time.</li>
-      <li><strong>Document AI Parsing &amp; Validation:</strong> enterprise pipeline using Docling and LlamaParse to extract/validate structured content from PDFs and Office docs — 96% field-level F1, 3× faster than manual baseline.</li>
-      <li><strong>Doc-to-Code Agentic Flow:</strong> end-to-end SDLC agent turning design docs into runnable frontend, backend, and test scaffolds (Claude Skills + validation loops) — cut initial scaffolding effort by 60%.</li>
-      <li><strong>Agent Consultant (R&amp;D):</strong> long-context retrieval stack (PageIndex + SimpleMem) for enterprise consulting — +28% top-1 retrieval accuracy vs. flat-RAG baseline.</li>
-      <li><strong>TestcaseAgent:</strong> automation agent that ingests specs, generates and executes web UI test cases, and writes improvement reports — 85% auto-generated test coverage, 50% fewer QA hours per release.</li>
-    </ul>
-    <div class="exp-tags">
-      <span>Python</span><span>PyTorch</span><span>LangGraph</span><span>LangSmith</span><span>Claude Skills</span><span>Docling</span><span>LlamaParse</span><span>Multi-Agent</span><span>RAG</span><span>FastAPI</span><span>Docker</span>
-    </div>
-  </div>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">AI Engineer</span>
-      <span class="exp-date">Jan 2025 — Jan 2026</span>
-    </div>
-    <div class="exp-company">Visily</div>
-    <ul>
-      <li><strong>Generative Design Systems:</strong> architected a multimodal image generation module using Stable Diffusion &amp; Google Image Gen — 40% increase in user-generated assets.</li>
-      <li><strong>Screenshot2Design (CV + Code Gen):</strong> engineered a hybrid pipeline combining YOLO-based object detection with LLM code generation to reconstruct UI from raw screenshots — 25% layout-accuracy improvement, removed most manual adjustments.</li>
-      <li><strong>Any2Component &amp; Design Systems:</strong> built an automated engine to convert unstructured user inputs into standardized UI components — 35% improvement in design-system adherence.</li>
-      <li><strong>System Optimization:</strong> optimized the Auto-Prototype engine via parallel processing — 60% faster end-to-end execution and higher concurrent-user capacity.</li>
-      <li><strong>RAG &amp; NLP Integration:</strong> enhanced Text-to-Design semantic understanding with Retrieval-Augmented Generation — +30% prompt-to-design relevance.</li>
-      <li><strong>Multimodal Layout Generation (Diagram-to-Design):</strong> applied document layout analysis (LayoutLM-style) + vision transformers to convert flowcharts and diagrams into structured editable UI layouts — 90% success rate; same pattern used for floor-plan / blueprint parsing.</li>
-      <li><strong>Intelligent UI Modification:</strong> built cross-screen modification services leveraging NLP and layout understanding to automate complex single- and multi-page design iterations.</li>
-    </ul>
-    <div class="exp-tags">
-      <span>Python</span><span>PyTorch</span><span>OpenCV</span><span>Hugging Face</span><span>ONNX</span><span>LLMs</span><span>Stable Diffusion</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>TypeScript</span>
-    </div>
-  </div>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">AI Engineer</span>
-      <span class="exp-date">May 2024 — Jan 2025</span>
-    </div>
-    <div class="exp-company">Kegmil</div>
-    <ul>
-      <li><strong>ConstructChatbot (Multimodal Document AI):</strong> end-to-end pipeline parsing construction PDFs and blueprints (text, tables, images, dimension annotations) with PaddleOCR + LayoutLM-style document layout analysis, feeding a multimodal RAG system — 94% retrieval accuracy with successful client integration.</li>
-      <li><strong>Agentic Call Center:</strong> developed a multi-agent voice assistant to automate customer-service call handling and structured information collection.</li>
-      <li><strong>TestAndTick (SDLC Automation):</strong> built an AI tool generating test cases from JIRA tickets — +60% QC throughput and −40% PO admin time.</li>
-    </ul>
-    <div class="exp-tags">
-      <span>Multi-Agent</span><span>LLMs</span><span>RAG</span><span>PaddleOCR</span><span>Donut</span><span>LayoutLM</span><span>FastAPI</span><span>Docker</span><span>ONNX</span><span>TorchServe</span><span>PostgreSQL</span>
-    </div>
-  </div>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">AI Engineer</span>
-      <span class="exp-date">Mar 2023 — May 2024</span>
-    </div>
-    <div class="exp-company">KMS Technology · Innovation Center (HRM Systems) &amp; Innovation Labs (KMS Healthcare)</div>
-    <ul>
-      <li><strong>Multi-Agent Systems (HRM):</strong> engineered an automated employee-contribution tracking system with CrewAI &amp; AutoGen, implementing Human-in-the-Loop (HITL) workflows for data integrity.</li>
-      <li><strong>LLM Orchestration (HRM):</strong> developed RAG-based features using LlamaIndex and FastAPI to enhance internal HRM system querying and reporting.</li>
-      <li><strong>GenCXR (Medical Imaging):</strong> built a chest X-ray object-detection + segmentation pipeline with PyTorch, Torchvision, Detectron2 / SAM (mAP / IoU / F1), driving an LLM-based automated radiology report generator.</li>
-      <li><strong>Model Training &amp; Optimization:</strong> led training and validation of Computer Vision models (PyTorch) for pathology detection — <strong>High Excellence in AI</strong> and <strong>2nd Prize at Techcon23</strong>.</li>
-      <li><strong>Medical Chatbot:</strong> integrated an LLM-based query system so clinicians can interact with generated radiology reports.</li>
-      <li><strong>Prescription Reminder:</strong> built an end-to-end patient-care solution using OCR and LlamaIndex to extract medication data from images and automate dosage scheduling.</li>
-    </ul>
-    <div class="exp-tags">
-      <span>PyTorch</span><span>Torchvision</span><span>OpenCV</span><span>Albumentations</span><span>PaddleOCR</span><span>Donut</span><span>Detectron2</span><span>SAM</span><span>LlamaIndex</span><span>CrewAI</span><span>AutoGen</span><span>FastAPI</span><span>Docker</span>
-    </div>
-  </div>
-
-  <div class="experience-item">
-    <div class="exp-header">
-      <span class="exp-title">AI Engineer Intern</span>
-      <span class="exp-date">Jan 2023 — Mar 2023</span>
-    </div>
-    <div class="exp-company">KYTESOFT Technology</div>
-    <ul>
-      <li>Researched state-of-the-art methods in face detection and verification.</li>
-      <li>Built a face-recognition pipeline using <strong>RetinaFace</strong> (detection) and <strong>ArcFace</strong> (verification).</li>
-    </ul>
-    <div class="exp-tags">
-      <span>Face Recognition</span><span>RetinaFace</span><span>ArcFace</span><span>PyTorch</span>
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════════════ TAB: Projects ═══════════════════ -->
-<div id="tab-projects" class="tab-panel">
-  <h2 class="section-title">projects</h2>
-
-  <div class="projects-grid">
-
-    <div class="project-card">
-      <div class="proj-icon"><i class="fas fa-chart-pie"></i></div>
-      <div class="proj-title"><a href="https://binhnam2907.github.io/img_cls/" target="_blank">Image Classification on Imbalanced CIFAR-10</a></div>
-      <div class="proj-desc">From-scratch PyTorch implementation of ResNet-50 trained on a long-tail imbalanced (20:1) CIFAR-10. Benchmarks 7 independent imbalance strategies (Weighted CE, Oversampling, Focal Loss, Class-Balanced Loss, Label Smoothing, Mixup, CutMix) plus a combined industry-best solution — all compared side-by-side with per-class F1, training curves, and heatmaps.</div>
-      <div class="proj-tags">
-        <span>PyTorch</span><span>ResNet-50</span><span>Focal Loss</span><span>CutMix</span><span>Mixup</span><span>Imbalanced Learning</span>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="proj-icon"><i class="fas fa-magnifying-glass"></i></div>
-      <div class="proj-title"><a href="https://github.com/santapo/small_object_detection" target="_blank">Small Object Detection</a></div>
-      <div class="proj-desc">Enhanced preprocessing and postprocessing pipeline that improves any object detection model's performance on small objects — without retraining. Built as an AIO2022 end-course project with a Streamlit demo app for interactive inference.</div>
-      <div class="proj-tags">
-        <span>Object Detection</span><span>Computer Vision</span><span>Streamlit</span><span>Python</span>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="proj-icon"><i class="fas fa-beer-mug-empty"></i></div>
-      <div class="proj-title"><a href="https://github.com/binhnam2907/hackhcmc-AIO_CGLG2.0" target="_blank">Heineken Image Analysis Tool</a></div>
-      <div class="proj-desc">HackHCMC hackathon project — an image analysis tool that detects brand logos, products, consumers, and advertising items using CLIP for location classification, OWLv2 + YOLOv10 for object detection, PaddleOCR for text extraction, and Gemini for image captioning and enhanced information extraction.</div>
-      <div class="proj-tags">
-        <span>CLIP</span><span>YOLOv10</span><span>OWLv2</span><span>PaddleOCR</span><span>Gemini</span><span>FastAPI</span><span>Streamlit</span>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ═══════════════════ TAB: Education ═══════════════════ -->
-<div id="tab-education" class="tab-panel">
-  <h2 class="section-title">education</h2>
-
-  <div class="edu-item">
-    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-    <div class="edu-content">
-      <div class="edu-degree">Bachelor of Computer Science</div>
-      <div class="edu-school">University of Science — VNU-HCM · High Quality Program · Major: Data Science / Computer Science</div>
-      <div class="edu-detail">Sep 2020 — Sep 2024 · GPA: 3.59 / 4.0 · Math GPA: 3.78 / 4.0</div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════════════ TAB: Skills ═══════════════════ -->
-<div id="tab-skills" class="tab-panel">
-  <h2 class="section-title">skills</h2>
-  <div class="skills-grid">
-    <div class="skill-category">
-      <h3>Programming &amp; Frameworks</h3>
-      <div class="tags">
-        <span>Python</span><span>SQL</span><span>PostgreSQL</span><span>TensorFlow</span><span>PyTorch</span><span>FastAPI</span><span>Docker</span><span>TypeScript</span>
-      </div>
-    </div>
-    <div class="skill-category">
-      <h3>Machine Learning &amp; AI</h3>
-      <div class="tags">
-        <span>Machine Learning</span><span>Deep Learning</span><span>Medical Image Analysis</span><span>Computer Vision</span><span>Large VLMs</span><span>NLP</span><span>LLMs</span><span>RAG</span><span>Data Augmentation</span>
-      </div>
-    </div>
-    <div class="skill-category">
-      <h3>Data &amp; Infrastructure</h3>
-      <div class="tags">
-        <span>Data Modeling</span><span>Data Visualization</span><span>Redis</span><span>MLOps</span><span>API Development</span><span>AWS</span><span>GCP</span><span>Cloud Deployment</span>
-      </div>
-    </div>
-    <div class="skill-category">
-      <h3>Tools &amp; Libraries</h3>
-      <div class="tags">
-        <span>Hugging Face</span><span>LangChain</span><span>LangGraph</span><span>LangSmith</span><span>LlamaIndex</span><span>Claude Skills</span><span>Docling</span><span>LlamaParse</span><span>PageIndex</span><span>SimpleMem</span><span>Streamlit</span><span>Git</span>
-      </div>
-    </div>
-    <div class="skill-category">
-      <h3>Soft Skills</h3>
-      <div class="tags">
-        <span>Leadership</span><span>Teamwork</span><span>Research</span><span>Project Management</span><span>Presentation</span>
-      </div>
-    </div>
-    <div class="skill-category">
-      <h3>Language</h3>
-      <div class="tags">
-        <span>English — TOEIC 725 (L&amp;R)</span><span>TOEIC 300 (S&amp;W)</span>
-      </div>
-    </div>
-  </div>
-</div>
+</section>
 
 </main>
 
 <footer>
-  &copy; 2026 Le Nguyen Binh Nam. Built with care.
+  <div class="wrap">
+    <span>© 2026 Le Nguyen Binh Nam</span>
+    <nav aria-label="Elsewhere">
+      <a href="mailto:lnbinhnamhcmus@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/binhnam2907" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=-wDkn7AAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+      <a href="https://github.com/binhnam2907" target="_blank" rel="noopener">GitHub</a>
+      <a href="cv/LNBN-Senior-AI-Engineer.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+    </nav>
+  </div>
 </footer>
 
 <script>
-function switchTab(name) {
-  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  document.getElementById('tab-' + name).classList.add('active');
-  document.querySelectorAll('.tab-btn').forEach(b => {
-    if (b.dataset.tab === name) b.classList.add('active');
+  // Highlight the nav link for the section in view.
+  (function () {
+    var list = document.querySelector('.nav-links');
+    var links = document.querySelectorAll('.nav-links a');
+    if (!('IntersectionObserver' in window) || !list || !links.length) return;
+
+    // Keep the active link visible in the horizontally scrolling menu (phones).
+    // Scroll only the menu itself; scrollIntoView would also move the page and
+    // cancel the user's scroll.
+    function revealInMenu(link) {
+      if (list.scrollWidth <= list.clientWidth) return;
+      var li = link.parentElement;
+      var left = li.offsetLeft - list.offsetLeft;
+      var right = left + li.offsetWidth;
+      if (left < list.scrollLeft) list.scrollLeft = left;
+      else if (right > list.scrollLeft + list.clientWidth) list.scrollLeft = right - list.clientWidth;
+    }
+
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a) { a.removeAttribute('aria-current'); });
+        var link = byId[entry.target.id];
+        if (link) {
+          link.setAttribute('aria-current', 'true');
+          revealInMenu(link);
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Object.keys(byId).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  })();
+
+  // Theme toggle. An explicit choice is remembered in this browser;
+  // otherwise the page follows the system setting.
+  (function () {
+    var btn = document.querySelector('.theme-toggle');
+    if (!btn) return;
+    var root = document.documentElement;
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    function current() { return root.getAttribute('data-theme') || (mq.matches ? 'dark' : 'light'); }
+    function render() {
+      var dark = current() === 'dark';
+      btn.innerHTML = '<i class="fa-solid ' + (dark ? 'fa-sun' : 'fa-moon') + '" aria-hidden="true"></i>';
+      btn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+      btn.title = btn.getAttribute('aria-label');
+    }
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      render();
+    });
+    if (mq.addEventListener) mq.addEventListener('change', render);
+    render();
+  })();
+
+  // Copy email to clipboard; fall back to selecting the address.
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.previousElementSibling;
+      function selectAddress() {
+        var range = document.createRange();
+        range.selectNodeContents(target);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+      function done() {
+        btn.textContent = 'Copied';
+        btn.setAttribute('data-done', '');
+        setTimeout(function () { btn.textContent = 'Copy'; btn.removeAttribute('data-done'); }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(done, selectAddress);
+      } else {
+        selectAddress();
+      }
+    });
   });
-  document.querySelector('.nav-links')?.classList.remove('open');
-}
 </script>
 
 </body>
